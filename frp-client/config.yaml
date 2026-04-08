@@ -26,6 +26,7 @@ options:
   webServerUser: "admin"
   webServerPassword: "123456789"
   customDomain: "example.com"
+  subdomain: "sub.example.com"
   proxyName: "homeassistant"
 schema:
   serverAddr: str
@@ -35,4 +36,5 @@ schema:
   webServerUser: str
   webServerPassword: str
   customDomain: str
+  subdomain: str
   proxyName: str
