@@ -25,7 +25,6 @@ options:
   webServerPort: 7500
   webServerUser: "admin"
   webServerPassword: "123456789"
-  customDomain: "example.com"
   subdomain: "sub.example.com"
   proxyName: "homeassistant"
 schema:
@@ -35,6 +34,5 @@ schema:
   webServerPort: int
   webServerUser: str
   webServerPassword: str
-  customDomain: str
   subdomain: str
   proxyName: str
